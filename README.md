@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="ProtocolDesign_logo.png" alt="ProtocolDesign logo" width="280">
+</p>
+
 # Clinical Research Protocol Assistant (ProtocolDesign)
 
 > A Windows desktop tool for Chinese medical research scenarios. It automatically expands a research summary into a structurally complete, properly formatted retrospective cohort study protocol as a DOCX document.
